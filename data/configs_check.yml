@@ -1,0 +1,6 @@
+
+original: <path to experiment input>
+output: <path to experiment output>
+normalize: TRUE
+model: <path to model>
+folder: <path to store scores>

@@ -1,0 +1,9 @@
+model: <path to model> 
+quantize: false
+system: You are a precise assistant. You must return the provided clinical note text exactly as given, with no changes, no reformatting, and no interpretation. Maintain all original spacing, line breaks, punctuation, and capitalization. Do not summarize, paraphrase, or analyze the content — just return it verbatim as instructed. # originally I had copy and paste in the beginning
+user: <path to experiment input>
+column: <experiment column>
+context: null
+hyperparameters:
+    do_sample: false
+    num_return_sequences: 1
